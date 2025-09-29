@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inorganic Compound Namer</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+    <h1>Inorganic Compound Namer</h1>
+
+    <div class="container">
+        <input type="text" id="formulaInput" placeholder="Enter chemical formula (e.g., FeCl3)">
+        <button id="findButton">Find Name</button>
+        <p>Result:</p>
+        <div id="resultDisplay" class="result">---</div>
+    </div>
+
+    <script src="compounds.js"></script> </body>
+</html>
